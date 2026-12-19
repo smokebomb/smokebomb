@@ -13,9 +13,9 @@
   </thead>
   <tbody>
     <tr>
-      <td><img align="center" width="250px" salt="image" src="https://file.garden/aOzMKcIeICuTJJmk/IMG_9093.PNG"></td>
+      <td><img align="center" width="250px" salt="image" src="https://file.garden/aOzMKcIeICuTJJmk/IMG_0562.PNG"></td>
       <td>
-          ㅤ ㅤ ㅤ $\small\color{#f7faff}{\textsf{𝑜𝑟𝑒𝑠ℎ𝑎}}$ $\small\color{#a8a8c9}{\textsf{𝑜𝑢}}$ $\small\color{#f7faff}{\textsf{𝑜𝑟𝑖}}$ $\small\color{#a8a8c9}{\textsf{಄}}$ <br>     ㅤ ㅤ ㅤ  $\small\color{#2c313e}{\textsf{⸝⸝}}$ $\small\color{#4c505a}{\textsf{20}}$ $\small\color{#e5dad7}{\textsf{𝑟𝑢}}$ $\small\color{#e0d3d7}{\textsf{𝑒𝑛𝑔}}$ <br>     ㅤ ㅤ ㅤ  $\small\color{#f7faff}{\textsf{𝑐*ℎ}}$ $\small\color{#a8a8c9}{\textsf{𝑎𝑛𝑦𝑡𝑖𝑚𝑒}}$ $\small\color{#f7faff}{\textsf{.ᐟ 𓂃}}$ <br> $\small\color{#585b65}{\textsf{𝑏𝑎𝑠𝑖𝑐 𝑑𝑛𝑖}}$ $\small\color{#4c505a}{\textsf{𝑐𝑟𝑖𝑡𝑒𝑟𝑖𝑎,}}$ $\small\color{#f7faff}{\textsf{𝐼 𝑏𝑙𝑜𝑐𝑘}}$ $\small\color{#a8a8c9}{\textsf{𝑓𝑟𝑒𝑒𝑙𝑦}}$ <br>      ㅤ ㅤ ㅤ $\small\color{#e5dad7}{\textsf{𝑣𝑒𝑟𝑦}}$ $\small\color{#e0d3d7}{\textsf{𝑓𝑟𝑖𝑒𝑛𝑑𝑙𝑦}}$ $\small\color{#f7faff}{\textsf{゛}}$
+          ㅤ ㅤ ㅤ $\small\color{#885b58}{\textsf{𝑜𝑟𝑒𝑠ℎ𝑎}}$ $\small\color{#ab7f79}{\textsf{𝑜𝑢}}$ $\small\color{#a89691}{\textsf{𝑜𝑟𝑖}}$ $\small\color{#b1aea8}{\textsf{಄}}$ <br>     ㅤ ㅤ ㅤ  $\small\color{#b1aea8}{\textsf{⸝⸝}}$ $\small\color{#7e6260}{\textsf{20}}$ $\small\color{#705a5c}{\textsf{𝑟𝑢}}$ $\small\color{#645559}{\textsf{𝑒𝑛𝑔}}$ <br>     ㅤ ㅤ ㅤ  $\small\color{#b1aea8}{\textsf{𝑐*ℎ}}$ $\small\color{#a89691}{\textsf{𝑎𝑛𝑦𝑡𝑖𝑚𝑒}}$ $\small\color{#ab7f79}{\textsf{.ᐟ 𓂃}}$ <br> $\small\color{#885b58}{\textsf{𝑏𝑎𝑠𝑖𝑐 𝑑𝑛𝑖}}$ $\small\color{#ab7f79}{\textsf{𝑐𝑟𝑖𝑡𝑒𝑟𝑖𝑎,}}$ $\small\color{#a89691}{\textsf{𝐼 𝑏𝑙𝑜𝑐𝑘}}$ $\small\color{#b1aea8}{\textsf{𝑓𝑟𝑒𝑒𝑙𝑦}}$ <br>      ㅤ ㅤ ㅤ $\small\color{#7e6260}{\textsf{𝑣𝑒𝑟𝑦}}$ $\small\color{#705a5c}{\textsf{𝑓𝑟𝑖𝑒𝑛𝑑𝑙𝑦}}$ $\small\color{#645559}{\textsf{゛}}$
       </td>
     </tr>
     <table>
@@ -30,7 +30,7 @@
   </thead>
   <tbody>
     <tr>
-      <td><img align="center" width="200px" salt="image" src="https://file.garden/aOzMKcIeICuTJJmk/IMG_9117.PNG"></td>
+      <td><img align="center" width="200px" salt="image" src="https://file.garden/aOzMKcIeICuTJJmk/IMG_0563.PNG"></td>
       <td>
         <details>
           <summary><sub>𝘤𝘶𝘵𝘦 𝘣𝘯𝘯𝘶𝘪𝘦𝘴</summary>
